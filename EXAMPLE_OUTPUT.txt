@@ -1,0 +1,43 @@
+Example pwrstat output that the widget parses:
+
+========================================
+The UPS information shows as following:
+
+        Properties:
+                Model Name.................. CP1500PFCLCD
+                Firmware Number............. CRHF102-402H.03
+                Rating Voltage.............. 120 V
+                Rating Power................ 900 Watt
+
+        Current UPS status:
+                State....................... Normal
+                Power Supply by............. Utility Power
+                Utility Voltage............. 120 V
+                Output Voltage.............. 120 V
+                Battery Capacity............ 100 %
+                Remaining Runtime........... 58 min.
+                Load........................ 150 Watt(16 %)
+                Line Interaction............ None
+                Test Result................. Passed at 2024/12/01 12:34:56
+                Last Power Event............ None
+========================================
+
+The widget extracts:
+- Model Name: CP1500PFCLCD
+- Firmware Number: CRHF102-402H.03
+- State: Normal
+- Battery Capacity: 100%
+- Remaining Runtime: 58m
+- Load: 150 Watt(16%)
+- Load (Watt): 150 W
+- Line Interaction: None
+- Test Result: Passed at 2024/12/01 12:34:56
+- Last Power Event: None
+- Utility Voltage: 120 V
+- Output Voltage: 120 V
+
+Panel display examples based on selected field:
+🔋 100%           (Battery Capacity)
+⚡ 150 W          (Load in Watts)
+🔌 Normal         (State)
+🪫 58m            (Remaining Runtime)

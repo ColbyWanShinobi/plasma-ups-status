@@ -1,0 +1,30 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "contact@owljet.com",
+                "Name": "OwlJet Dev Team"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Monitor CyberPower UPS status in your panel",
+        "EnabledByDefault": true,
+        "FormFactors": [
+            "desktop",
+            "tablet",
+            "handset"
+        ],
+        "Icon": "battery",
+        "Id": "com.owljet.ups-status",
+        "License": "GPL-3.0+",
+        "Name": "UPS Status",
+        "Version": "1.0.0",
+        "Website": "https://github.com/yourusername/ups-details"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.ups-status"
+    ]
+}
